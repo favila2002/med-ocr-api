@@ -1,0 +1,14 @@
+node_modules/
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+terraform.tfvars
+tfplan
+
+.env
+*.log
+.DS_Store

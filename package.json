@@ -1,0 +1,33 @@
+{
+  "name": "visionapp",
+  "version": "0.1.0",
+  "description": "Healthcare-style OCR / document digitization proof of concept",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:local": "node scripts/test-local.js",
+    "docker:build": "docker build -t visionapp:local .",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down",
+    "test:docker": "node scripts/test-docker.js",
+    "image:publish": "node scripts/publish-image.js",
+    "test:gke": "node scripts/test-gke.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ocr",
+    "google-cloud-vision",
+    "express",
+    "healthcare"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google-cloud/vision": "^5.3.7",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "multer": "^2.0.1"
+  }
+}

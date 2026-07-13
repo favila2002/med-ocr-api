@@ -1,0 +1,9 @@
+project_id = "YOUR_PROJECT_ID"
+region     = "us-central1"
+
+# keep these in sync with the WI binding in iam.tf
+kubernetes_namespace       = "visionapp"
+kubernetes_service_account = "visionapp"
+
+# optional — leave blank to use the default Artifact Registry image path
+# app_image = "us-central1-docker.pkg.dev/YOUR_PROJECT_ID/visionapp/visionapp:latest"
